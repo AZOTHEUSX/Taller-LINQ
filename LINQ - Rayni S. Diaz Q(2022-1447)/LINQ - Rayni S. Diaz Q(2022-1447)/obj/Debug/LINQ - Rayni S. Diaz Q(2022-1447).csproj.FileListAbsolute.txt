@@ -1,0 +1,8 @@
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\bin\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.exe.config
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\bin\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.exe
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\bin\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.pdb
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\obj\Debug\LINQ - Rayni S. Diaz Q(2022-1447).csproj.AssemblyReference.cache
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\obj\Debug\LINQ - Rayni S. Diaz Q(2022-1447).csproj.CoreCompileInputs.cache
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\obj\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.exe
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\obj\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.pdb
+C:\Users\RD\source\repos\LINQ - Rayni S. Diaz Q(2022-1447)\LINQ - Rayni S. Diaz Q(2022-1447)\obj\Debug\LINQ___Rayni_S.Diaz_Q_2022_1447_.exe.config
